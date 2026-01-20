@@ -1,8 +1,8 @@
 
 import "./App.css"
 import { createBrowserRouter, RouterProvider } from "react-router-dom"
-import './App.css'
 
+import './index.css'
 import Home from "./pages/Home"
 import Contact from "./pages/Contact"
 import Country from "./pages/Country"

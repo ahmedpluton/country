@@ -9,9 +9,9 @@ const Error = () => {
   return (
 
     <>
-        <h1>error page</h1>
-   
-<Link to='/'><button className='btn'>go back</button></Link>
+        <h1 className='flex justify-center '>error page</h1>
+      {error && <p>{error.data}</p>}
+<Link to='/'><button className='py-2 px-4 bg-amber-50 text-gray-950 rounded-xl'>go back</button></Link>
     </>
 
   )
