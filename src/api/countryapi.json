@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "country": "Pakistan",
+    "population": 241000000,
+    "capital": "Islamabad",
+    "interesting_facts": [
+      "Home to K2, the world's second-highest mountain.",
+      "Indus Valley Civilization is one of the oldest in the world.",
+      "Produces some of the finest footballs used in international matches."
+    ]
+  },
+  {
+    "id": 2,
+    "country": "India",
+    "population": 1430000000,
+    "capital": "New Delhi",
+    "interesting_facts": [
+      "The world's largest democracy.",
+      "Chess originated in India.",
+      "Has more than 22 official languages."
+    ]
+  },
+  {
+    "id": 3,
+    "country": "China",
+    "population": 1412000000,
+    "capital": "Beijing",
+    "interesting_facts": [
+      "The Great Wall is over 13,000 miles long.",
+      "Invented paper, gunpowder, and printing.",
+      "Largest producer of electronics worldwide."
+    ]
+  },
+  {
+    "id": 4,
+    "country": "United States",
+    "population": 339000000,
+    "capital": "Washington, D.C.",
+    "interesting_facts": [
+      "No official national language.",
+      "Alaska is the largest state by area.",
+      "Has the world's largest economy."
+    ]
+  },
+  {
+    "id": 5,
+    "country": "Brazil",
+    "population": 216000000,
+    "capital": "Brasília",
+    "interesting_facts": [
+      "Home to the Amazon Rainforest.",
+      "Largest coffee producer in the world.",
+      "Has won the FIFA World Cup five times."
+    ]
+  },
+  {
+    "id": 6,
+    "country": "Russia",
+    "population": 146000000,
+    "capital": "Moscow",
+    "interesting_facts": [
+      "Largest country by land area.",
+      "Spans 11 time zones.",
+      "Lake Baikal is the deepest lake in the world."
+    ]
+  },
+  {
+    "id": 7,
+    "country": "Japan",
+    "population": 124000000,
+    "capital": "Tokyo",
+    "interesting_facts": [
+      "Consists of over 6,800 islands.",
+      "Square watermelons were invented here.",
+      "Tokyo is the most populated metro area."
+    ]
+  },
+  {
+    "id": 8,
+    "country": "Germany",
+    "population": 84000000,
+    "capital": "Berlin",
+    "interesting_facts": [
+      "Home to over 1,500 types of sausages.",
+      "Autobahn has sections with no speed limit.",
+      "World leader in engineering."
+    ]
+  },
+  {
+    "id": 9,
+    "country": "United Kingdom",
+    "population": 67000000,
+    "capital": "London",
+    "interesting_facts": [
+      "Invented the modern railway system.",
+      "London has more than 170 museums.",
+      "The Queen owned all unmarked swans."
+    ]
+  },
+  {
+    "id": 10,
+    "country": "France",
+    "population": 65000000,
+    "capital": "Paris",
+    "interesting_facts": [
+      "Most visited country in the world.",
+      "Over 1,200 varieties of cheese.",
+      "The Eiffel Tower was meant to be temporary."
+    ]
+  },
+  {
+    "id": 11,
+    "country": "Italy",
+    "population": 59000000,
+    "capital": "Rome",
+    "interesting_facts": [
+      "Has more UNESCO World Heritage sites than any country.",
+      "Pizza originated here.",
+      "Rome is over 2,700 years old."
+    ]
+  },
+  {
+    "id": 12,
+    "country": "Canada",
+    "population": 40000000,
+    "capital": "Ottawa",
+    "interesting_facts": [
+      "Has the longest coastline in the world.",
+      "More lakes than any other country.",
+      "Invented basketball."
+    ]
+  },
+  {
+    "id": 13,
+    "country": "Australia",
+    "population": 27000000,
+    "capital": "Canberra",
+    "interesting_facts": [
+      "More kangaroos than people.",
+      "The Great Barrier Reef is the largest coral reef system.",
+      "Home to the world’s deadliest animals."
+    ]
+  },
+  {
+    "id": 14,
+    "country": "South Africa",
+    "population": 60000000,
+    "capital": "Pretoria",
+    "interesting_facts": [
+      "Has three capital cities.",
+      "Nelson Mandela was its first Black president.",
+      "One of the most biodiverse countries."
+    ]
+  },
+  {
+    "id": 15,
+    "country": "Saudi Arabia",
+    "population": 36000000,
+    "capital": "Riyadh",
+    "interesting_facts": [
+      "Home to Islam’s two holiest cities.",
+      "Has no permanent rivers.",
+      "World’s largest oil exporter."
+    ]
+  }
+]
